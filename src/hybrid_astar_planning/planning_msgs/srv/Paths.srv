@@ -1,0 +1,9 @@
+float32[] start
+float32[] goal
+float32[] ox
+float32[] oy
+---
+bool success
+float32[] x_list
+float32[] y_list
+float32[] yaw_list
